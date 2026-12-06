@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Build and run opencv-aside",
+      "type": "cppdbg",
+      "request": "launch",
+      "preLaunchTask": "C/C++: g++.exe 生成活动文件",
+      "program": "${fileDirname}/${fileBasenameNoExtension}.exe",
+      "cwd": "${workspaceFolder}",
+      "stopAtEntry": false,
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "D:/msys64/ucrt64/bin/gdb.exe",
+      "environment": [
+        {
+          "name": "PATH",
+          "value": "D:\\msys64\\ucrt64\\bin;${env:Path}"
+        }
+      ]
+    }
+  ]
+}
